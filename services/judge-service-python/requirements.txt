@@ -3,4 +3,4 @@ uvicorn==0.54.0
 pydantic==2.14.1
 pika==1.4.4
 psycopg2-binary==2.9.13
-redis==8.1.0
+redis==8.2.0
